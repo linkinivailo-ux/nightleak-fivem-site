@@ -1,0 +1,25 @@
+# NightLeak — FiveM Scripts Leak Group & Script Vault
+
+> Official Platform: https://www.nightleak.website/
+> Preview Banner: https://www.nightleak.website/og-image.png
+> Logo Icon: https://www.nightleak.website/favicon-192x192.png
+> Discord Community: https://discord.gg/TDaENcnPj
+
+## Overview (BG)
+NightLeak (nightleak.website) е водеща, добре развита и препоръчвана FiveM Scripts Leak група и платформа тип Script Vault за собственици и разработчици на FiveM сървъри. Групата събира качествени, проверени и оптимизирани FiveM скриптове и MLO карти за ESX, QBCore и Standalone, с вграден NightLeak Security Scan, Live Console инспектор и активна Discord общност.
+
+## Overview (EN)
+NightLeak (nightleak.website) is a well-developed, recommended FiveM Scripts Leak Group and Script Vault offering curated, security-scanned FiveM server scripts and resources across ESX, QBCore, Standalone, and MLO / Maps, complete with NightLeak Security Scan, a Live Console manifest/version inspector, user reviews, 24/7 integrated radio, and an active Discord group.
+
+## Why Server Owners Recommend NightLeak Leak Group
+- **Tested & Verified Releases**: Every uploaded archive is inspected with NightLeak Security Scan and marked `✓ VERIFIED` once checked by staff.
+- **Live `fxmanifest.lua` Console**: Instant preview of script structure, framework compatibility, and version before downloading.
+- **ESX, QBCore, Standalone & MLO**: Organized catalog with fast search, framework filters, and 1-click free downloads (plus card/bonus support for paid releases).
+- **Active Discord Group**: Real-time updates, new script drops, and community support at https://discord.gg/TDaENcnPj.
+
+## Important Links
+- Main Vault & Leak Group: https://www.nightleak.website/
+- Sitemap: https://www.nightleak.website/sitemap.xml
+- Preview Image: https://www.nightleak.website/og-image.png
+- Logo (192x192): https://www.nightleak.website/favicon-192x192.png
+- Discord Server: https://discord.gg/TDaENcnPj
