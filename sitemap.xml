@@ -9,11 +9,11 @@
     <image:image>
       <image:loc>https://www.nightleak.website/og-image.png</image:loc>
       <image:title>NightLeak — FiveM Scripts Leak Group &amp; Script Vault</image:title>
-      <image:caption>NightLeak (nightleak.website) — FiveM Scripts Leak група и Script Vault за ESX, QBCore, Standalone скриптове и MLO карти</image:caption>
+      <image:caption>NightLeak — FiveM Scripts Leak група и Script Vault за ESX, QBCore, Standalone скриптове и MLO карти</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://www.nightleak.website/favicon-192x192.png</image:loc>
-      <image:title>NightLeak Logo</image:title>
+      <image:loc>https://www.nightleak.website/nightleak-thumb.png</image:loc>
+      <image:title>NightLeak — FiveM Script Vault Logo</image:title>
     </image:image>
   </url>
 </urlset>
