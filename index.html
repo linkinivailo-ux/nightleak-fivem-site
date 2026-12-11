@@ -277,12 +277,7 @@
           ADMIN PANEL
         </button>
 
-        <!-- Logged Out: Visitor Discord Name + Login / Register -->
-        <button id="nav-visitor-discord-btn" type="button" onclick="openVisitorDiscordModal()" class="px-3.5 py-2 rounded-xl bg-indigo-950/70 border border-indigo-400/50 hover:bg-indigo-900/70 text-xs font-extrabold tracking-wider text-indigo-200 uppercase transition cursor-pointer flex items-center gap-1.5">
-          <span>💬</span>
-          <span id="nav-visitor-discord-label">DISCORD ИМЕ</span>
-        </button>
-
+        <!-- Logged Out: Login / Register -->
         <button id="nav-auth-btn" onclick="openAuthModal('login')" class="px-4 py-2 rounded-xl bg-slate-900 border border-cyan-400/50 hover:bg-cyan-950/50 text-xs font-extrabold tracking-wider text-cyan-300 uppercase transition cursor-pointer flex items-center gap-2">
           <span>ВХОД / РЕГИСТРАЦИЯ</span>
           <span id="nav-auth-bonus-tag" class="px-2 py-0.5 rounded-md bg-amber-500/20 border border-amber-400/50 text-[10px] text-amber-300 font-black">+5 € БОНУС</span>
@@ -810,21 +805,9 @@
                      class="w-full px-3.5 py-2.5 rounded-xl bg-[#070913] border border-slate-700/80 focus:border-purple-400 focus:outline-none text-sm text-white" />
             </div>
 
-            <div>
-              <label class="block text-xs font-semibold text-slate-300 mb-1.5">Имейл *</label>
-              <input id="detail-comment-email" type="email" required placeholder="email@example.com"
-                     class="w-full px-3.5 py-2.5 rounded-xl bg-[#070913] border border-slate-700/80 focus:border-purple-400 focus:outline-none text-sm text-white" />
-            </div>
-
-            <div>
-              <label class="block text-xs font-semibold text-slate-300 mb-1.5">Интернет страница</label>
-              <input id="detail-comment-website" type="text" placeholder="https://..."
-                     class="w-full px-3.5 py-2.5 rounded-xl bg-[#070913] border border-slate-700/80 focus:border-purple-400 focus:outline-none text-sm text-white" />
-            </div>
-
             <label class="flex items-start gap-2.5 text-xs text-slate-300 cursor-pointer select-none">
               <input id="detail-comment-remember" type="checkbox" class="mt-0.5 w-4 h-4 accent-purple-500 rounded cursor-pointer" />
-              <span>Запазване на името, имейл адреса и уебсайта ми в този браузър за следващия път когато коментирам.</span>
+              <span>Запазване на името ми в този браузър за следващия път когато коментирам.</span>
             </label>
 
             <div>
@@ -1018,11 +1001,6 @@
         <div>
           <label class="block text-xs font-bold text-slate-300 uppercase mb-1.5">Парола</label>
           <input id="reg-password" type="password" required minlength="4" placeholder="Минимум 4 символа"
-                 class="w-full px-3.5 py-2.5 rounded-xl bg-[#070913] border border-slate-700 focus:border-cyan-400 focus:outline-none text-sm text-white" />
-        </div>
-        <div>
-          <label class="block text-xs font-bold text-slate-300 uppercase mb-1.5">Discord име или Discord ID <span class="text-slate-500 font-normal">(по желание — за снимка)</span></label>
-          <input id="reg-discord" type="text" placeholder="Напр. iv4o или 18-цифрено Discord ID"
                  class="w-full px-3.5 py-2.5 rounded-xl bg-[#070913] border border-slate-700 focus:border-cyan-400 focus:outline-none text-sm text-white" />
         </div>
         <button type="submit" class="w-full py-3 rounded-xl btn-gradient-primary text-xs font-extrabold tracking-wider text-white uppercase cursor-pointer">
@@ -1598,30 +1576,6 @@
         </div>
 
         <div id="admin-users-accounts-list" class="space-y-3"></div>
-      </div>
-
-      <!-- MODAL: VISITOR DISCORD NAME (FOR VISITORS WITHOUT AN ACCOUNT) -->
-      <div id="visitor-discord-modal" class="fixed inset-0 z-[80] hidden items-start justify-center p-4 bg-black/85 backdrop-blur-md overflow-y-auto">
-        <div class="w-full max-w-md rounded-3xl bg-[#0b0e1c] border border-indigo-500/50 shadow-[0_0_60px_rgba(99,102,241,0.3)] p-6 relative my-2 sm:my-8 space-y-4">
-          <button type="button" onclick="closeModal('visitor-discord-modal')" class="absolute top-4 right-4 text-slate-400 hover:text-white p-1.5 rounded-lg hover:bg-slate-800 cursor-pointer">✕</button>
-          <div>
-            <span class="px-2.5 py-0.5 rounded-md bg-indigo-500/20 border border-indigo-400/40 text-[10px] font-black text-indigo-300 uppercase">DISCORD ИДЕНТИФИКАЦИЯ</span>
-            <h4 class="text-lg font-black text-white uppercase mt-1">ТВОЕТО DISCORD ИМЕ</h4>
-            <p class="text-xs text-slate-400 mt-0.5">Въведи как се казваш в Discord (или Discord ID), за да се показва в „Посетители (Live)“ вместо браузъра ти.</p>
-          </div>
-          <form onsubmit="saveVisitorDiscordProfile(event)" class="space-y-3">
-            <input id="visitor-discord-name-input" type="text" required minlength="2" placeholder="Напр. ivailo_linkin"
-                   class="w-full px-3.5 py-2.5 rounded-xl bg-[#070913] border border-slate-700 focus:border-indigo-400 focus:outline-none text-sm text-white" />
-            <div class="flex gap-2">
-              <button type="submit" class="flex-1 py-2.5 rounded-xl btn-gradient-primary text-xs font-extrabold text-white uppercase cursor-pointer">
-                ЗАПАЗИ DISCORD ИМЕ
-              </button>
-              <button id="visitor-discord-clear-btn" type="button" onclick="clearVisitorDiscordProfile()" class="px-4 py-2.5 rounded-xl bg-rose-500/15 border border-rose-500/40 hover:bg-rose-500/30 text-xs font-bold text-rose-300 uppercase cursor-pointer">
-                Изчисти
-              </button>
-            </div>
-          </form>
-        </div>
       </div>
 
       <!-- MODAL: IBAN PASSWORD & BANK APP 6-DIGIT CODE VERIFICATION -->
@@ -2263,32 +2217,72 @@
       }
     }
 
-    async function resolveDiscordProfile(discordInput) {
-      const raw = String(discordInput || '').trim();
-      if (!raw) return { avatarUrl: '', displayName: '', username: '', needsIdOrWidget: false };
-      if (/^(https?:\/\/|data:image\/)/i.test(raw)) {
-        return { avatarUrl: raw, displayName: '', username: '', needsIdOrWidget: false };
-      }
+    function normalizeDiscordHandle(val) {
+      return String(val || '').replace(/^@+/, '').trim().toLowerCase().replace(/[\s_.-]+/g, '');
+    }
 
-      // 1. Check live members from the NightLeak Discord server widget (by ID, username, nick or global_name)
+    function findDiscordGuildMember(query) {
+      const raw = String(query || '').trim();
+      if (!raw) return null;
       const guildMembers = (state.discordGuild && Array.isArray(state.discordGuild.members)) ? state.discordGuild.members : [];
+      if (!guildMembers.length) return null;
+
       const lowerRaw = raw.replace(/^@+/, '').toLowerCase();
-      const matchedMember = guildMembers.find(m =>
+      const normRaw = normalizeDiscordHandle(raw);
+
+      // 1. Exact ID / username / nick / global_name match
+      const exact = guildMembers.find(m =>
         String(m.id || '') === raw ||
         String(m.username || '').toLowerCase() === lowerRaw ||
         String(m.nick || '').toLowerCase() === lowerRaw ||
         String(m.global_name || '').toLowerCase() === lowerRaw
       );
-      if (matchedMember && matchedMember.avatar_url) {
+      if (exact) return exact;
+
+      // 2. Normalized match (ignore spaces, dots, underscores, hyphens)
+      if (normRaw.length >= 2) {
+        const normMatch = guildMembers.find(m =>
+          normalizeDiscordHandle(m.username) === normRaw ||
+          normalizeDiscordHandle(m.nick) === normRaw ||
+          normalizeDiscordHandle(m.global_name) === normRaw
+        );
+        if (normMatch) return normMatch;
+      }
+
+      // 3. Unique prefix / contains match for queries >= 3 chars
+      if (normRaw.length >= 3) {
+        const partial = guildMembers.filter(m =>
+          normalizeDiscordHandle(m.username).includes(normRaw) ||
+          normalizeDiscordHandle(m.nick).includes(normRaw) ||
+          normalizeDiscordHandle(m.global_name).includes(normRaw)
+        );
+        if (partial.length === 1) return partial[0];
+      }
+
+      return null;
+    }
+
+    async function resolveDiscordProfile(discordInput) {
+      const raw = String(discordInput || '').trim();
+      if (!raw) return { avatarUrl: '', displayName: '', username: '', discordId: '', needsIdOrWidget: false };
+      if (/^(https?:\/\/|data:image\/)/i.test(raw)) {
+        return { avatarUrl: raw, displayName: '', username: '', discordId: '', needsIdOrWidget: false };
+      }
+
+      // 1. Check live members from the NightLeak Discord server widget (by ID, username, nick or global_name)
+      const matchedMember = findDiscordGuildMember(raw);
+      if (matchedMember) {
         return {
-          avatarUrl: matchedMember.avatar_url,
-          displayName: matchedMember.nick || matchedMember.username || '',
+          avatarUrl: matchedMember.avatar_url || '',
+          displayName: matchedMember.nick || matchedMember.global_name || matchedMember.username || '',
           username: matchedMember.username || '',
+          discordId: String(matchedMember.id || ''),
           needsIdOrWidget: false
         };
       }
 
       // Support known Owner Discord handles even when Server Widget is disabled
+      const lowerRaw = raw.replace(/^@+/, '').toLowerCase();
       const knownHandleMap = {
         'iv4o': DEFAULT_OWNER_DISCORD_ID,
         'ivailo_23032': DEFAULT_OWNER_DISCORD_ID
@@ -2297,7 +2291,7 @@
       const mappedId = knownHandleMap[lowerRaw] || '';
       const id = idMatch ? idMatch[0] : mappedId;
       if (!id) {
-        return { avatarUrl: '', displayName: '', username: '', needsIdOrWidget: true };
+        return { avatarUrl: '', displayName: '', username: '', discordId: '', needsIdOrWidget: true };
       }
 
       // 2. JAPI Discord Lookup (CORS enabled)
@@ -2316,6 +2310,7 @@
             avatarUrl,
             displayName: d1.data.global_name || d1.data.username || '',
             username: d1.data.username || '',
+            discordId: id,
             needsIdOrWidget: false
           };
         }
@@ -2329,6 +2324,7 @@
           avatarUrl: `https://cdn.discordapp.com/avatars/${id}/${dAlpha.avatar.id}.${ext}?size=256`,
           displayName: dAlpha.global_name || dAlpha.username || '',
           username: dAlpha.username || '',
+          discordId: id,
           needsIdOrWidget: false
         };
       }
@@ -2342,6 +2338,7 @@
           avatarUrl: `https://cdn.discordapp.com/avatars/${id}/${u2.avatar}.${ext}?size=256`,
           displayName: u2.global_name || u2.username || '',
           username: u2.username || '',
+          discordId: id,
           needsIdOrWidget: false
         };
       }
@@ -2352,11 +2349,12 @@
           avatarUrl: DEFAULT_OWNER_DISCORD_AVATAR,
           displayName: 'iv4o',
           username: 'ivailo_23032',
+          discordId: DEFAULT_OWNER_DISCORD_ID,
           needsIdOrWidget: false
         };
       }
 
-      return { avatarUrl: '', displayName: '', username: '', needsIdOrWidget: false };
+      return { avatarUrl: '', displayName: '', username: '', discordId: id, needsIdOrWidget: false };
     }
 
     async function resolveDiscordAvatarFromId(discordInput) {
@@ -2493,17 +2491,103 @@
       fileInput.value = '';
     }
 
+    async function ensureDiscordGuildWidgetMembers() {
+      if (state.discordGuild && Array.isArray(state.discordGuild.members) && state.discordGuild.members.length > 0) {
+        return state.discordGuild.members;
+      }
+      if (!state.discordGuild || !state.discordGuild.id) return [];
+      try {
+        const wRes = await fetch(`https://discord.com/api/guilds/${state.discordGuild.id}/widget.json`);
+        if (wRes.ok) {
+          const wData = await wRes.json();
+          state.discordGuild.widgetEnabled = true;
+          state.discordGuild.members = Array.isArray(wData.members) ? wData.members : [];
+          return state.discordGuild.members;
+        }
+      } catch (e) {}
+      return [];
+    }
+
+    async function autoSyncUserFromDiscordGroup(userId, sourceTag = 'auto') {
+      const target = state.users.find(u => u.id === userId);
+      if (!target) return false;
+      await ensureDiscordGuildWidgetMembers();
+
+      const emailPrefix = String(target.email || '').split('@')[0].trim();
+      const candidates = [target.discordId, target.username, emailPrefix].filter(Boolean);
+      let resolved = null;
+      for (const cand of candidates) {
+        const res = await resolveDiscordProfile(cand);
+        if (res && (res.discordId || res.avatarUrl)) {
+          resolved = res;
+          break;
+        }
+      }
+      if (!resolved) return false;
+
+      let changed = false;
+      if (resolved.discordId && !target.discordId) {
+        target.discordId = resolved.discordId;
+        changed = true;
+      }
+      if (
+        resolved.avatarUrl &&
+        target.discordAvatarMode !== 'server' &&
+        !(target.discordAvatarUrl && target.discordAvatarUrl.startsWith('data:image/')) &&
+        resolved.avatarUrl !== target.discordAvatarUrl
+      ) {
+        target.discordAvatarUrl = resolved.avatarUrl;
+        target.discordAvatarMode = 'custom';
+        changed = true;
+      }
+
+      if (changed) {
+        if (state.currentUser && state.currentUser.id === target.id) {
+          state.currentUser = target;
+        }
+        if (sourceTag === 'register' || sourceTag === 'login') {
+          const idInfo = target.discordId ? ` (Discord ID: ${target.discordId})` : '';
+          pushRegConsoleLog('[AUTO-DISCORD]', `Автоматично намерен в Discord групата за ${target.username}${idInfo}!`, 'text-cyan-300');
+        }
+        saveAllToStorage();
+        refreshAllUI();
+      }
+      return Boolean(target.discordAvatarUrl || target.discordId);
+    }
+
     async function syncAllStaffDiscordAvatars() {
       let updated = false;
       for (const u of state.users) {
-        if (u.discordAvatarMode === 'server' || (u.discordAvatarUrl && u.discordAvatarUrl.startsWith('data:image/'))) {
+        const isLocalImg = Boolean(u.discordAvatarUrl && u.discordAvatarUrl.startsWith('data:image/'));
+        if (u.discordAvatarMode === 'server' || isLocalImg) {
           continue;
         }
         if (userHasGrantedPermissions(u) && (u.discordId || u.username)) {
-          const av = await resolveDiscordAvatarFromId(u.discordId || u.username);
-          if (av && av !== u.discordAvatarUrl) {
-            u.discordAvatarUrl = av;
-            updated = true;
+          const res = await resolveDiscordProfile(u.discordId || u.username);
+          if (res) {
+            if (res.discordId && !u.discordId) {
+              u.discordId = res.discordId;
+              updated = true;
+            }
+            if (res.avatarUrl && res.avatarUrl !== u.discordAvatarUrl) {
+              u.discordAvatarUrl = res.avatarUrl;
+              u.discordAvatarMode = 'custom';
+              updated = true;
+            }
+          }
+        } else if (!u.discordId || !u.discordAvatarUrl) {
+          const emailPrefix = String(u.email || '').split('@')[0].trim();
+          const m = findDiscordGuildMember(u.username) || (emailPrefix ? findDiscordGuildMember(emailPrefix) : null);
+          if (m) {
+            if (m.id && !u.discordId) {
+              u.discordId = String(m.id);
+              updated = true;
+            }
+            if (m.avatar_url && m.avatar_url !== u.discordAvatarUrl) {
+              u.discordAvatarUrl = m.avatar_url;
+              u.discordAvatarMode = 'custom';
+              updated = true;
+            }
           }
         }
       }
@@ -2720,6 +2804,9 @@
       document.getElementById('login-password').value = '';
       refreshAllUI();
       showToast(`Добре дошъл обратно, ${user.username}!`, 'success');
+      if (!user.discordId || (!user.discordAvatarUrl && user.discordAvatarMode !== 'server')) {
+        autoSyncUserFromDiscordGroup(user.id, 'login');
+      }
     }
 
     function pushRegConsoleLog(tag, text, tone = 'text-cyan-300') {
@@ -2743,7 +2830,6 @@
       const username = document.getElementById('reg-username').value.trim();
       const email = document.getElementById('reg-email').value.trim().toLowerCase();
       const password = document.getElementById('reg-password').value;
-      const regDiscord = (document.getElementById('reg-discord')?.value || '').trim();
 
       if (!isRealEmailAddress(email)) {
         showToast('Моля, въведи истински имейл адрес (напр. Gmail, Abv, Yahoo)! Фалшиви имейли не се приемат.', 'error');
@@ -2767,7 +2853,7 @@
         permissions: [],
         bonusBalance: welcomeBonus,
         purchasedScripts: [],
-        discordId: regDiscord,
+        discordId: '',
         discordAvatarUrl: '',
         registeredAt: Date.now()
       });
@@ -2779,28 +2865,16 @@
         text: `Нов потребител се регистрира в nightleak.website: ${username}`,
         time: 'Току-що'
       });
-      pushRegConsoleLog('[NEW USER]', `Нова регистрация: ${username} (${email})${regDiscord ? ' • Discord: ' + regDiscord : ''}`, 'text-emerald-300 font-bold');
+      pushRegConsoleLog('[NEW USER]', `Нова регистрация: ${username} (${email})`, 'text-emerald-300 font-bold');
       closeModal('auth-modal');
       document.getElementById('register-form').reset();
       refreshAllUI();
       showToast(`Успешна регистрация! Получи ${welcomeBonus.toFixed(2)} € начален бонус!`, 'success');
 
-      // Async Discord avatar lookup (by Discord input or username/widget) without blocking registration UX
-      const lookupKey = regDiscord || username;
-      const res = await resolveDiscordProfile(lookupKey);
-      if (res && res.avatarUrl) {
-        const target = state.users.find(u => u.id === newUser.id);
-        if (target && !target.discordAvatarUrl) {
-          target.discordAvatarUrl = res.avatarUrl;
-          target.discordAvatarMode = 'custom';
-          if (state.currentUser && state.currentUser.id === target.id) {
-            state.currentUser = target;
-          }
-          pushRegConsoleLog('[AUTO-AVATAR]', `Автоматично заредена Discord снимка за ${username}!`, 'text-cyan-300');
-          saveAllToStorage();
-          refreshAllUI();
-        }
-      } else {
+      // Automatic Discord group lookup (ID + avatar) without requiring manual input
+      await autoSyncUserFromDiscordGroup(newUser.id, 'register');
+      const syncedUser = state.users.find(u => u.id === newUser.id);
+      if (!syncedUser || !syncedUser.discordAvatarUrl) {
         pushRegConsoleLog('[WAIT AVATAR]', `${username} е без снимка — добави му снимка от LIVE конзолата (Discord група / ID / файл).`, 'text-amber-300');
       }
     }
@@ -4645,6 +4719,12 @@
       if (commentUser && commentUser.discordAvatarUrl) {
         return `<img src="${escapeHtml(commentUser.discordAvatarUrl)}" alt="${escapeHtml(authorName)}" onerror="this.onerror=null;this.src='${escapeHtml(serverIcon)}';" class="w-9 h-9 rounded-full object-cover border border-purple-400/50 shrink-0" />`;
       }
+      const directAvatar = (itemOrName && typeof itemOrName === 'object' && itemOrName.authorAvatarUrl)
+        ? String(itemOrName.authorAvatarUrl)
+        : ((findDiscordGuildMember(authorName) || {}).avatar_url || '');
+      if (directAvatar) {
+        return `<img src="${escapeHtml(directAvatar)}" alt="${escapeHtml(authorName)}" onerror="this.onerror=null;this.src='${escapeHtml(serverIcon)}';" class="w-9 h-9 rounded-full object-cover border border-purple-400/50 shrink-0" />`;
+      }
       if ((commentUser && userHasGrantedPermissions(commentUser)) || (role && role !== 'Member')) {
         return `<img src="${escapeHtml(serverIcon)}" alt="${escapeHtml(authorName)}" class="w-9 h-9 rounded-full object-cover border border-purple-400/50 shrink-0" />`;
       }
@@ -4737,8 +4817,6 @@
 
     function prefillCommentForm() {
       const nameInput = document.getElementById('detail-comment-name');
-      const emailInput = document.getElementById('detail-comment-email');
-      const webInput = document.getElementById('detail-comment-website');
       const remInput = document.getElementById('detail-comment-remember');
       const textInput = document.getElementById('detail-comment-text');
       if (textInput) textInput.value = '';
@@ -4748,18 +4826,12 @@
 
       if (state.currentUser) {
         if (nameInput) nameInput.value = state.currentUser.username || '';
-        if (emailInput) emailInput.value = state.currentUser.email || '';
-        if (webInput) webInput.value = (saved && saved.website) ? saved.website : '';
         if (remInput) remInput.checked = Boolean(saved);
       } else if (saved && typeof saved === 'object') {
         if (nameInput) nameInput.value = saved.name || '';
-        if (emailInput) emailInput.value = saved.email || '';
-        if (webInput) webInput.value = saved.website || '';
         if (remInput) remInput.checked = true;
       } else {
         if (nameInput) nameInput.value = '';
-        if (emailInput) emailInput.value = '';
-        if (webInput) webInput.value = '';
         if (remInput) remInput.checked = false;
       }
     }
@@ -4792,19 +4864,17 @@
 
       const text = document.getElementById('detail-comment-text').value.trim();
       const name = document.getElementById('detail-comment-name').value.trim();
-      const email = document.getElementById('detail-comment-email').value.trim();
-      const website = document.getElementById('detail-comment-website').value.trim();
-      const remember = document.getElementById('detail-comment-remember').checked;
-      const replyToId = document.getElementById('detail-comment-reply-to').value.trim();
+      const remember = Boolean(document.getElementById('detail-comment-remember')?.checked);
+      const replyToId = (document.getElementById('detail-comment-reply-to')?.value || '').trim();
 
-      if (!text || !name || !email) {
-        showToast('Моля, попълни коментар, име и имейл.', 'error');
+      if (!text || !name) {
+        showToast('Моля, попълни коментар и име.', 'error');
         return;
       }
 
       if (remember) {
         try {
-          localStorage.setItem('nl_comment_author_prefs_v1', JSON.stringify({ name, email, website }));
+          localStorage.setItem('nl_comment_author_prefs_v1', JSON.stringify({ name }));
         } catch (err) {}
       } else {
         try { localStorage.removeItem('nl_comment_author_prefs_v1'); } catch (err) {}
@@ -4814,12 +4884,19 @@
         ? state.currentUser.role
         : 'Member';
 
+      const guildHit = findDiscordGuildMember(name);
       const newComment = {
         id: 'cmt-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6),
         authorUserId: state.currentUser ? state.currentUser.id : '',
         author: name,
-        email,
-        website,
+        email: state.currentUser ? (state.currentUser.email || '') : '',
+        website: '',
+        authorAvatarUrl: (state.currentUser && state.currentUser.discordAvatarUrl)
+          ? state.currentUser.discordAvatarUrl
+          : ((guildHit && guildHit.avatar_url) ? guildHit.avatar_url : ''),
+        discordId: (state.currentUser && state.currentUser.discordId)
+          ? state.currentUser.discordId
+          : ((guildHit && guildHit.id) ? String(guildHit.id) : ''),
         role: roleLabel,
         text,
         createdAt: Date.now(),
@@ -4846,6 +4923,22 @@
       cancelReplyToComment();
       renderDetailComments(s);
       showToast('Коментарът беше публикуван!', 'success');
+
+      if (!newComment.authorAvatarUrl) {
+        (async () => {
+          await ensureDiscordGuildWidgetMembers();
+          const res = await resolveDiscordProfile(name);
+          if (res && (res.avatarUrl || res.discordId)) {
+            if (res.avatarUrl) newComment.authorAvatarUrl = res.avatarUrl;
+            if (res.discordId) newComment.discordId = res.discordId;
+            saveAllToStorage();
+            emitAnonymousVisitorPing(true);
+            if (state.activeDetailScriptId === s.id) {
+              renderDetailComments(s);
+            }
+          }
+        })();
+      }
     }
 
     function toggleCommentLike(commentId, replyId) {
@@ -6343,18 +6436,12 @@
 
       const u = state.currentUser;
       const authBtn = document.getElementById('nav-auth-btn');
-      const visitorDiscordBtn = document.getElementById('nav-visitor-discord-btn');
-      const visitorDiscordLabel = document.getElementById('nav-visitor-discord-label');
       const userBox = document.getElementById('nav-user-box');
       const bonusPill = document.getElementById('nav-bonus-pill');
       const adminBtn = document.getElementById('nav-admin-btn');
 
       if (u) {
         authBtn.classList.add('hidden');
-        if (visitorDiscordBtn) {
-          visitorDiscordBtn.classList.add('hidden');
-          visitorDiscordBtn.classList.remove('flex');
-        }
         userBox.classList.remove('hidden');
         userBox.classList.add('flex');
         bonusPill.classList.remove('hidden');
@@ -6382,14 +6469,6 @@
         }
       } else {
         authBtn.classList.remove('hidden');
-        if (visitorDiscordBtn) {
-          visitorDiscordBtn.classList.remove('hidden');
-          visitorDiscordBtn.classList.add('flex');
-          const vIdent = getVisitorIdentity();
-          if (visitorDiscordLabel) {
-            visitorDiscordLabel.textContent = vIdent.discordName ? `💬 ${vIdent.discordName}` : 'DISCORD ИМЕ';
-          }
-        }
         userBox.classList.add('hidden');
         userBox.classList.remove('flex');
         bonusPill.classList.add('hidden');
@@ -6512,8 +6591,7 @@
         'auth-modal',
         'script-editor-modal',
         'admin-panel-modal',
-        'iban-security-modal',
-        'visitor-discord-modal'
+        'iban-security-modal'
       ];
       const anyOpen = modalIds.some(id => {
         const el = document.getElementById(id);
@@ -6591,6 +6669,20 @@
 
     function getVisitorIdentity() {
       const dev = detectVisitorOsBrowser();
+      let commentPrefs = null;
+      try { commentPrefs = JSON.parse(localStorage.getItem('nl_comment_author_prefs_v1') || 'null'); } catch (e) {}
+      if (commentPrefs && commentPrefs.name) {
+        const guildMatch = findDiscordGuildMember(commentPrefs.name);
+        return {
+          displayName: commentPrefs.name,
+          discordName: guildMatch ? (guildMatch.username || guildMatch.nick || commentPrefs.name) : '',
+          discordAvatar: (guildMatch && guildMatch.avatar_url) ? guildMatch.avatar_url : '',
+          browser: dev.browser,
+          os: dev.os,
+          source: guildMatch ? 'discord' : 'browser_profile'
+        };
+      }
+
       let savedDiscord = null;
       try { savedDiscord = JSON.parse(localStorage.getItem(VISITOR_DISCORD_PROFILE_KEY) || 'null'); } catch (e) {}
       if (savedDiscord && savedDiscord.discordName) {
@@ -6604,19 +6696,6 @@
         };
       }
 
-      let commentPrefs = null;
-      try { commentPrefs = JSON.parse(localStorage.getItem('nl_comment_author_prefs_v1') || 'null'); } catch (e) {}
-      if (commentPrefs && commentPrefs.name) {
-        return {
-          displayName: commentPrefs.name,
-          discordName: '',
-          discordAvatar: '',
-          browser: dev.browser,
-          os: dev.os,
-          source: 'browser_profile'
-        };
-      }
-
       return {
         displayName: `${dev.browser} Посетител`,
         discordName: '',
@@ -6625,60 +6704,6 @@
         os: dev.os,
         source: 'browser'
       };
-    }
-
-    function openVisitorDiscordModal() {
-      let saved = null;
-      try { saved = JSON.parse(localStorage.getItem(VISITOR_DISCORD_PROFILE_KEY) || 'null'); } catch (e) {}
-      const inp = document.getElementById('visitor-discord-name-input');
-      if (inp) inp.value = (saved && saved.discordName) ? saved.discordName : '';
-      const modal = document.getElementById('visitor-discord-modal');
-      if (modal) {
-        modal.classList.remove('hidden');
-        modal.classList.add('flex');
-        modal.scrollTop = 0;
-        syncBodyModalScrollLock();
-      }
-    }
-
-    async function saveVisitorDiscordProfile(e) {
-      e.preventDefault();
-      const inp = document.getElementById('visitor-discord-name-input');
-      const raw = (inp ? inp.value : '').trim();
-      if (raw.length < 2) {
-        showToast('Въведи валидно Discord име.', 'error');
-        return;
-      }
-
-      const members = (state.discordGuild && Array.isArray(state.discordGuild.members)) ? state.discordGuild.members : [];
-      const lowerRaw = raw.replace(/^@+/, '').toLowerCase();
-      const matched = members.find(m =>
-        String(m.id || '') === raw ||
-        String(m.username || '').toLowerCase() === lowerRaw ||
-        String(m.nick || '').toLowerCase() === lowerRaw
-      );
-      const resolved = matched ? { avatarUrl: matched.avatar_url || '', displayName: matched.username || '', username: matched.username || '' } : await resolveDiscordProfile(raw);
-      const discordName = matched ? matched.username : (resolved.displayName || resolved.username || raw);
-      const discordAvatar = (matched && matched.avatar_url) || resolved.avatarUrl || '';
-
-      localStorage.setItem(VISITOR_DISCORD_PROFILE_KEY, JSON.stringify({
-        discordName,
-        discordAvatar: discordAvatar || ''
-      }));
-      emitAnonymousVisitorPing(true);
-      closeModal('visitor-discord-modal');
-      refreshAllUI();
-      showToast(`Discord името „${discordName}“ е запазено!`, 'success');
-    }
-
-    function clearVisitorDiscordProfile() {
-      localStorage.removeItem(VISITOR_DISCORD_PROFILE_KEY);
-      const inp = document.getElementById('visitor-discord-name-input');
-      if (inp) inp.value = '';
-      emitAnonymousVisitorPing(true);
-      closeModal('visitor-discord-modal');
-      refreshAllUI();
-      showToast('Discord името е премахнато.', 'info');
     }
 
     function emitAnonymousVisitorPing(forceUpdate = false) {
