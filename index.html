@@ -13,6 +13,7 @@
   <meta name="application-name" content="NightLeak" />
   <meta name="apple-mobile-web-app-title" content="NightLeak" />
   <link rel="canonical" href="https://www.nightleak.website/" />
+  <meta name="thumbnail" content="https://www.nightleak.website/nightleak-thumb.png" />
 
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="NightLeak" />
@@ -43,7 +44,13 @@
     "name": "NightLeak",
     "alternateName": ["NightLeak FiveM", "NightLeak Script Vault", "NightLeak Leak Group"],
     "url": "https://www.nightleak.website/",
-    "image": "https://www.nightleak.website/nightleak-thumb.png",
+    "thumbnailUrl": "https://www.nightleak.website/nightleak-thumb.png",
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://www.nightleak.website/nightleak-thumb.png",
+      "width": 512,
+      "height": 512
+    },
     "inLanguage": ["bg", "en"],
     "description": "NightLeak е водеща, добре развита и препоръчвана FiveM Scripts Leak група и Script Vault за ESX, QBCore, Standalone скриптове и MLO карти с NightLeak Security Scan, Live инспектор, 24/7 радио и активна Discord група.",
     "potentialAction": {
@@ -60,6 +67,22 @@
   {
     "@context": "https://schema.org",
     "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://www.nightleak.website/#webpage",
+        "url": "https://www.nightleak.website/",
+        "name": "NightLeak — FiveM Script Vault (ESX, QBCore, Standalone & MLO)",
+        "isPartOf": { "@id": "https://www.nightleak.website/#website" },
+        "about": { "@id": "https://www.nightleak.website/#organization" },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://www.nightleak.website/nightleak-thumb.png",
+          "width": 512,
+          "height": 512
+        },
+        "thumbnailUrl": "https://www.nightleak.website/nightleak-thumb.png",
+        "inLanguage": "bg"
+      },
       {
         "@type": "Organization",
         "@id": "https://www.nightleak.website/#organization",
@@ -359,7 +382,7 @@
       </h1>
 
       <p id="hero-sub-title" class="text-sm sm:text-base text-slate-300 max-w-2xl mx-auto leading-relaxed">
-        Официалният архив на NightLeak (nightleak.website) за FiveM сървъри. Разгледай подготвените слотове за ресурси, провери конфигурациите и изтегли наличните скриптове.
+        Официалният архив на NightLeak за FiveM сървъри. Разгледай подготвените слотове за ресурси, провери конфигурациите и изтегли наличните скриптове.
       </p>
 
       <div class="pt-2 flex flex-wrap items-center justify-center gap-4">
@@ -531,16 +554,20 @@
 
     <!-- ABOUT NIGHTLEAK & FAQ (SEO + AI DISCOVERY) -->
     <section id="about-nightleak-section" class="rounded-3xl glass-card p-6 sm:p-8 space-y-6">
-      <div class="space-y-2">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-400/30 text-[10px] font-extrabold tracking-widest text-cyan-300 uppercase">
-          NIGHTLEAK • FIVEM SCRIPTS LEAK GROUP &amp; VAULT
+      <div class="flex flex-col sm:flex-row sm:items-center gap-4">
+        <img src="https://www.nightleak.website/nightleak-thumb.png" alt="NightLeak — FiveM Script Vault Logo" width="84" height="84" loading="eager"
+             class="w-20 h-20 rounded-2xl border border-purple-500/40 shadow-[0_0_24px_rgba(168,85,247,0.35)] shrink-0 object-cover" />
+        <div class="space-y-2">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-400/30 text-[10px] font-extrabold tracking-widest text-cyan-300 uppercase">
+            NIGHTLEAK • FIVEM SCRIPTS LEAK GROUP &amp; VAULT
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-black text-white tracking-tight">
+            За NightLeak — FiveM Scripts Leak Group &amp; Vault
+          </h2>
+          <p class="text-sm text-slate-300 leading-relaxed max-w-4xl">
+            NightLeak е водеща, добре развита и препоръчвана <strong class="text-white">FiveM Scripts Leak група</strong> и архив за качествени FiveM скриптове, оптимизирана за администратори и разработчици на сървъри. Обединява ресурси за <strong class="text-white">ESX, QBCore, Standalone и MLO / Maps</strong> с вграден <strong class="text-emerald-300">NightLeak Security Scan</strong>, <strong class="text-purple-300">Live Console</strong> инспектор на архивите, бонус система, 24/7 радио и активна Discord група — препоръчван избор за сигурни и готови FiveM скриптове.
+          </p>
         </div>
-        <h2 class="text-2xl sm:text-3xl font-black text-white tracking-tight">
-          За NightLeak — FiveM Scripts Leak Group &amp; Vault
-        </h2>
-        <p class="text-sm text-slate-300 leading-relaxed max-w-4xl">
-          NightLeak е водеща, добре развита и препоръчвана <strong class="text-white">FiveM Scripts Leak група</strong> и архив за качествени FiveM скриптове, оптимизирана за администратори и разработчици на сървъри. Обединява ресурси за <strong class="text-white">ESX, QBCore, Standalone и MLO / Maps</strong> с вграден <strong class="text-emerald-300">NightLeak Security Scan</strong>, <strong class="text-purple-300">Live Console</strong> инспектор на архивите, бонус система, 24/7 радио и активна Discord група — препоръчван избор за сигурни и готови FiveM скриптове.
-        </p>
       </div>
 
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
@@ -607,7 +634,7 @@
 
   <!-- FOOTER -->
   <footer class="border-t border-purple-500/20 bg-[#05070f] py-6 text-center text-xs text-slate-500">
-    © 2026 <span class="text-slate-300 font-bold">nightleak.website</span> • FiveM Script Vault. Всички права запазени.
+    © 2026 <span class="text-slate-300 font-bold">NightLeak</span> • FiveM Script Vault. Всички права запазени.
   </footer>
 
   <!-- ===================================================================== -->
@@ -968,6 +995,20 @@
         <button id="auth-tab-register" onclick="switchAuthTab('register')" class="py-2 rounded-lg text-xs font-extrabold uppercase text-slate-400 hover:text-white cursor-pointer">РЕГИСТРАЦИЯ (+5 €)</button>
       </div>
 
+      <!-- 1-Click Discord OAuth2 Login -->
+      <div class="space-y-3">
+        <button type="button" onclick="loginWithDiscordOAuth()"
+                class="w-full py-3 px-4 rounded-xl bg-[#5865F2] hover:bg-[#4752C4] text-xs font-extrabold tracking-wider text-white uppercase transition cursor-pointer flex items-center justify-center gap-2.5 shadow-[0_0_24px_rgba(88,101,242,0.45)]">
+          <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028z"/></svg>
+          <span>ВЛЕЗ С DISCORD (СЪС СНИМКА)</span>
+        </button>
+        <div class="flex items-center gap-3 text-[11px] text-slate-500 uppercase font-bold">
+          <div class="h-px flex-1 bg-slate-800"></div>
+          <span>или с имейл и парола</span>
+          <div class="h-px flex-1 bg-slate-800"></div>
+        </div>
+      </div>
+
       <!-- Login Form -->
       <form id="login-form" onsubmit="handleLogin(event)" class="space-y-4">
         <div>
@@ -1250,7 +1291,7 @@
           </div>
 
           <div class="p-4 rounded-2xl bg-[#070913] border border-purple-500/30 space-y-3">
-            <h4 class="text-xs font-extrabold text-cyan-400 uppercase">Discord Бутон</h4>
+            <h4 class="text-xs font-extrabold text-cyan-400 uppercase">Discord Бутон &amp; Вход с Discord (OAuth2)</h4>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <div>
                 <label class="block text-[11px] font-bold text-slate-400 uppercase mb-1">Текст на бутона</label>
@@ -1259,6 +1300,11 @@
               <div>
                 <label class="block text-[11px] font-bold text-slate-400 uppercase mb-1">Discord Линк</label>
                 <input id="set-discord-url" type="url" class="w-full px-3 py-2 rounded-xl bg-[#0e1224] border border-slate-700 text-xs text-white" />
+              </div>
+              <div class="sm:col-span-2">
+                <label class="block text-[11px] font-bold text-indigo-300 uppercase mb-1">Discord OAuth2 Client ID (за бутон „Влез с Discord“)</label>
+                <input id="set-discord-client-id" type="text" placeholder="18-цифрен Client ID от discord.com/developers" class="w-full px-3 py-2 rounded-xl bg-[#0e1224] border border-indigo-500/40 text-xs text-white font-mono-code" />
+                <p class="text-[11px] text-slate-400 mt-1">В Discord Developer Portal → OAuth2 → Redirects добави: <strong class="text-cyan-300">https://www.nightleak.website/</strong></p>
               </div>
             </div>
           </div>
@@ -1691,6 +1737,8 @@
       protectedAccount: true
     };
 
+    const DISCORD_OAUTH_CLIENT_ID = '';
+
     const DEFAULT_SETTINGS = {
       siteTitle: 'NIGHTLEAK',
       siteSubtitle: 'FIVEM SCRIPT VAULT',
@@ -1698,9 +1746,10 @@
       logoDataUrl: DEFAULT_LOGO_DATA_URI,
       discordLabel: 'DISCORD',
       discordUrl: 'https://discord.gg/TDaENcnPj',
+      discordClientId: DISCORD_OAUTH_CLIENT_ID,
       heroBadge: 'EXCLUSIVE FIVEM RESOURCES • ESX / QBCORE / STANDALONE',
       heroTitle: 'WELCOME TO THE UNDERSIDE OF FIVEM SCRIPTING',
-      heroSubtitle: 'Официалният архив на NightLeak (nightleak.website) за FiveM сървъри. Разгледай подготвените слотове за ресурси, провери конфигурациите и изтегли наличните скриптове.',
+      heroSubtitle: 'Официалният архив на NightLeak за FiveM сървъри. Разгледай подготвените слотове за ресурси, провери конфигурациите и изтегли наличните скриптове.',
       heroBrowseBtnText: 'РАЗГЛЕДАЙ VAULT-A',
       welcomeBonusEur: 5.00,
       statusAuto: true,
@@ -2879,6 +2928,145 @@
       const syncedUser = state.users.find(u => u.id === newUser.id);
       if (!syncedUser || !syncedUser.discordAvatarUrl) {
         pushRegConsoleLog('[WAIT AVATAR]', `${username} е без снимка — добави му снимка от LIVE конзолата (Discord група / ID / файл).`, 'text-amber-300');
+      }
+    }
+
+    function getDiscordOAuthRedirectUri() {
+      const host = String(window.location.hostname || '').toLowerCase();
+      if (host === 'nightleak.website' || host === 'www.nightleak.website') {
+        return 'https://www.nightleak.website/';
+      }
+      return window.location.origin + window.location.pathname;
+    }
+
+    function loginWithDiscordOAuth() {
+      const clientId = String((state.settings && state.settings.discordClientId) || DISCORD_OAUTH_CLIENT_ID || '').trim();
+      if (!/^\d{16,22}$/.test(clientId)) {
+        showToast('Добави Discord Client ID (от discord.com/developers → OAuth2, Redirect: https://www.nightleak.website/) в Admin Panel → 2. Лого, Заглавия & Discord.', 'error');
+        return;
+      }
+      const redirectUri = getDiscordOAuthRedirectUri();
+      const oauthState = 'nl_' + Math.random().toString(36).slice(2) + Date.now().toString(36);
+      try {
+        sessionStorage.setItem('nl_discord_oauth_state', oauthState);
+      } catch (e) {}
+      const authUrl = `https://discord.com/oauth2/authorize?client_id=${encodeURIComponent(clientId)}&response_type=token&redirect_uri=${encodeURIComponent(redirectUri)}&scope=identify%20email&state=${encodeURIComponent(oauthState)}`;
+      window.location.href = authUrl;
+    }
+
+    async function handleDiscordOAuthCallback() {
+      const rawHash = String(window.location.hash || '');
+      if (!rawHash || (!rawHash.includes('access_token=') && !rawHash.includes('error='))) {
+        return;
+      }
+      const params = new URLSearchParams(rawHash.replace(/^#/, ''));
+      const oauthError = params.get('error');
+      const accessToken = params.get('access_token');
+      const tokenType = params.get('token_type') || 'Bearer';
+      const returnedState = params.get('state') || '';
+
+      try {
+        history.replaceState(null, '', window.location.pathname + window.location.search);
+      } catch (e) {}
+
+      if (oauthError || !accessToken) {
+        showToast('Входът с Discord беше отказан.', 'error');
+        return;
+      }
+
+      try {
+        const expectedState = sessionStorage.getItem('nl_discord_oauth_state');
+        sessionStorage.removeItem('nl_discord_oauth_state');
+        if (expectedState && returnedState !== expectedState) {
+          showToast('Невалидна Discord OAuth сесия. Опитай отново.', 'error');
+          return;
+        }
+      } catch (e) {}
+
+      try {
+        const res = await fetch('https://discord.com/api/users/@me', {
+          headers: { Authorization: `${tokenType} ${accessToken}` }
+        });
+        if (!res.ok) {
+          showToast('Не успях да заредя Discord профила ти.', 'error');
+          return;
+        }
+        const dUser = await res.json();
+        const discordId = String(dUser.id || '').trim();
+        if (!discordId) {
+          showToast('Липсва Discord ID от профила.', 'error');
+          return;
+        }
+        const displayName = String(dUser.global_name || dUser.username || 'DiscordUser').trim();
+        const discordEmail = String(dUser.email || '').trim().toLowerCase();
+
+        let avatarUrl = '';
+        if (dUser.avatar) {
+          const ext = String(dUser.avatar).startsWith('a_') ? 'gif' : 'png';
+          avatarUrl = `https://cdn.discordapp.com/avatars/${discordId}/${dUser.avatar}.${ext}?size=256`;
+        } else {
+          let defIdx = 0;
+          try {
+            if (dUser.discriminator && dUser.discriminator !== '0') {
+              defIdx = Number(dUser.discriminator) % 5;
+            } else {
+              defIdx = Number((BigInt(discordId) >> 22n) % 6n);
+            }
+          } catch (e) {}
+          avatarUrl = `https://cdn.discordapp.com/embed/avatars/${defIdx}.png`;
+        }
+
+        let user = state.users.find(u =>
+          (u.discordId && String(u.discordId) === discordId) ||
+          (discordEmail && String(u.email || '').toLowerCase() === discordEmail)
+        );
+
+        if (user) {
+          user.discordId = discordId;
+          const isLocalImg = Boolean(user.discordAvatarUrl && user.discordAvatarUrl.startsWith('data:image/'));
+          if (avatarUrl && user.discordAvatarMode !== 'server' && !isLocalImg) {
+            user.discordAvatarUrl = avatarUrl;
+            user.discordAvatarMode = 'custom';
+          }
+          state.currentUser = user;
+          localStorage.setItem(STORAGE_KEYS.SESSION, user.email);
+          saveAllToStorage();
+          refreshAllUI();
+          showToast(`Добре дошъл с Discord, ${user.username}!`, 'success');
+        } else {
+          const welcomeBonus = getWelcomeBonusEur();
+          const newUser = normalizeUserRecord({
+            id: 'usr-' + Date.now(),
+            username: displayName,
+            email: discordEmail || `discord_${discordId}@nightleak.gg`,
+            password: 'dc_' + Math.random().toString(36).slice(2, 10),
+            role: 'MEMBER',
+            isStaff: false,
+            allowCustomEmail: true,
+            permissions: [],
+            bonusBalance: welcomeBonus,
+            purchasedScripts: [],
+            discordId,
+            discordAvatarUrl: avatarUrl,
+            discordAvatarMode: 'custom',
+            registeredAt: Date.now()
+          });
+          state.users.push(newUser);
+          state.currentUser = newUser;
+          localStorage.setItem(STORAGE_KEYS.SESSION, newUser.email);
+          state.activity.unshift({
+            id: 'act-' + Date.now(),
+            text: `Нов потребител влезе с Discord в NightLeak: ${displayName}`,
+            time: 'Току-що'
+          });
+          pushRegConsoleLog('[DISCORD LOGIN]', `Вход с Discord: ${displayName} (ID: ${discordId})`, 'text-indigo-300 font-bold');
+          saveAllToStorage();
+          refreshAllUI();
+          showToast(`Влезе с Discord (${displayName})! Получи ${welcomeBonus.toFixed(2)} € бонус!`, 'success');
+        }
+        closeModal('auth-modal');
+      } catch (err) {
+        showToast('Грешка при свързване с Discord.', 'error');
       }
     }
 
@@ -6313,6 +6501,8 @@
       document.getElementById('adm-logo-preview').src = state.settings.logoDataUrl;
       document.getElementById('set-discord-label').value = state.settings.discordLabel;
       document.getElementById('set-discord-url').value = state.settings.discordUrl;
+      const dcClientEl = document.getElementById('set-discord-client-id');
+      if (dcClientEl) dcClientEl.value = state.settings.discordClientId || DISCORD_OAUTH_CLIENT_ID || '';
       document.getElementById('set-site-title').value = state.settings.siteTitle;
       document.getElementById('set-site-subtitle').value = state.settings.siteSubtitle;
       document.getElementById('set-hero-badge').value = state.settings.heroBadge;
@@ -6346,6 +6536,8 @@
     function saveGeneralSettings() {
       state.settings.discordLabel = document.getElementById('set-discord-label').value.trim() || 'DISCORD';
       state.settings.discordUrl = document.getElementById('set-discord-url').value.trim() || 'https://discord.gg/TDaENcnPj';
+      const dcClientEl = document.getElementById('set-discord-client-id');
+      if (dcClientEl) state.settings.discordClientId = dcClientEl.value.trim();
       state.settings.siteTitle = document.getElementById('set-site-title').value.trim() || 'NIGHTLEAK';
       state.settings.siteSubtitle = document.getElementById('set-site-subtitle').value.trim() || 'FIVEM SCRIPT VAULT';
       state.settings.heroBadge = document.getElementById('set-hero-badge').value.trim();
@@ -7377,6 +7569,7 @@
     } catch (e) {}
     emitAnonymousVisitorPing();
     refreshAllUI();
+    handleDiscordOAuthCallback();
     syncLiveDiscordInviteStats();
     syncAllStaffDiscordAvatars();
   </script>
